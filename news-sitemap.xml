@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.hipicaaldia.com/noticias/20261128-lorenzo-de-luca-y-denver-de-talma-ganan-la-prueba-de-150-m-del-csi5-w-de-madrid</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Hípica al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T21:35:38+01:00</news:publication_date>
+      <news:title>Lorenzo de Luca y Denver de Talma ganan la prueba de 1,50 m del CSI5*-W de Madrid en la ronda ganadora</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.hipicaaldia.com/noticias/20261128-maria-caetano-y-hit-plus-completan-el-doblete-en-madrid-con-la-victoria-en-el</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Hípica al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T21:35:38+01:00</news:publication_date>
+      <news:title>Maria Caetano y Hit Plus completan el doblete en Madrid con la victoria en el Freestyle de la Copa del Mundo de Doma</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.hipicaaldia.com/noticias/20261128-boyd-exell-gana-la-etapa-de-madrid-de-la-copa-del-mundo-de-enganches-tras</loc>
     <news:news>
       <news:publication>
