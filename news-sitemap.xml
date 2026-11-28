@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.hipicaaldia.com/noticias/20261128-boyd-exell-gana-la-etapa-de-madrid-de-la-copa-del-mundo-de-enganches-tras</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Hípica al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T13:36:30+01:00</news:publication_date>
+      <news:title>Boyd Exell gana la etapa de Madrid de la Copa del Mundo de enganches tras imponerse en el desempate</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.hipicaaldia.com/noticias/20261127-daniel-deusser-y-navarro-van-het-eelshof-ganan-la-prueba-de-150-m-del-csi5-w-de</loc>
     <news:news>
       <news:publication>
