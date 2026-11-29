@@ -277,6 +277,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://www.hipicaaldia.com/noticias/20261129-daniel-deusser-y-navarro-van-het-eelshof-ganan-la-etapa-de-madrid-de-la-copa-del</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://www.hipicaaldia.com/noticias/20261128-lorenzo-de-luca-y-denver-de-talma-ganan-la-prueba-de-150-m-del-csi5-w-de-madrid</loc>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
@@ -451,12 +457,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.hipicaaldia.com/noticias/20261120-nueve-binomios-espanoles-saltan-este-fin-de-semana-en-verona-rouen-y-opglabbeek</loc>
-    <lastmod>2026-11-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://www.hipicaaldia.com/noticias/20261120-casas-novas-abre-la-descarga-de-invitaciones-para-su-csi5-w-de-diciembre</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>weekly</changefreq>
@@ -465,6 +465,12 @@
   <url>
     <loc>https://www.hipicaaldia.com/noticias/20261120-daniel-coyle-y-calippo-57-ganan-la-prueba-de-150-m-del-csi5-w-de-santa-anita</loc>
     <lastmod>2026-11-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.hipicaaldia.com/noticias/20261120-nueve-binomios-espanoles-saltan-este-fin-de-semana-en-verona-rouen-y-opglabbeek</loc>
+    <lastmod>2026-11-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
