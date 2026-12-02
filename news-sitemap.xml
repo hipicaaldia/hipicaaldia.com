@@ -12,15 +12,4 @@
       <news:title>El Kentucky Horse Park se postula para organizar los Campeonatos del Mundo FEI de 2030</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.hipicaaldia.com/noticias/20261129-daniel-deusser-y-navarro-van-het-eelshof-ganan-la-etapa-de-madrid-de-la-copa-del</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Hípica al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T21:34:54+01:00</news:publication_date>
-      <news:title>Daniel Deusser y Navarro van het Eelshof ganan la etapa de Madrid de la Copa del Mundo de salto como único doble cero</news:title>
-    </news:news>
-  </url>
 </urlset>
