@@ -277,6 +277,24 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://www.hipicaaldia.com/noticias/20261207-harm-lahde-y-oak-grove-s-commander-bond-ganan-el-gran-premio-de-baicoi</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.hipicaaldia.com/noticias/20261207-nicole-holmen-y-h-m-que-sera-ganan-el-gran-premio-de-estocolmo</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.hipicaaldia.com/noticias/20261207-peder-fredricson-y-alcapone-des-carmille-ganan-la-copa-del-mundo-de-a-coruna</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://www.hipicaaldia.com/noticias/20261201-el-kentucky-horse-park-se-postula-para-organizar-los-campeonatos-del-mundo-fei</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
@@ -445,18 +463,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.hipicaaldia.com/noticias/20261120-guy-williams-y-kazandor-hero-z-ganan-la-prueba-de-145-m-del-csi4-de-valencia</loc>
-    <lastmod>2026-11-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.hipicaaldia.com/noticias/20261120-peter-van-der-waaij-deja-el-cargo-de-chef-d-equipe-de-salto-en-swiss-equestrian</loc>
-    <lastmod>2026-11-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://www.hipicaaldia.com/noticias/20261120-casas-novas-abre-la-descarga-de-invitaciones-para-su-csi5-w-de-diciembre</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>weekly</changefreq>
@@ -475,8 +481,20 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://www.hipicaaldia.com/noticias/20261120-guy-williams-y-kazandor-hero-z-ganan-la-prueba-de-145-m-del-csi4-de-valencia</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://www.hipicaaldia.com/noticias/20261120-nueve-binomios-espanoles-saltan-este-fin-de-semana-en-verona-rouen-y-opglabbeek</loc>
     <lastmod>2026-11-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.hipicaaldia.com/noticias/20261120-peter-van-der-waaij-deja-el-cargo-de-chef-d-equipe-de-salto-en-swiss-equestrian</loc>
+    <lastmod>2026-11-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
