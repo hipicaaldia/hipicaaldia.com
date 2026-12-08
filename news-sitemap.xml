@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.hipicaaldia.com/noticias/20261208-el-casco-del-caballo-de-deporte-como-crece-cada-cuanto-se-hierra-y-por-que-manda</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Hípica al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T03:31:21+01:00</news:publication_date>
+      <news:title>El casco del caballo de deporte: cómo crece, cada cuánto se hierra y por qué manda el herrador</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.hipicaaldia.com/noticias/20261207-harm-lahde-y-oak-grove-s-commander-bond-ganan-el-gran-premio-de-baicoi</loc>
     <news:news>
       <news:publication>
