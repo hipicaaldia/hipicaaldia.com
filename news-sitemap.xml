@@ -13,6 +13,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://www.hipicaaldia.com/noticias/20261210-que-incluye-el-examen-precompra-de-un-caballo-y-que-pedir-por-escrito</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Hípica al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T17:12:40+01:00</news:publication_date>
+      <news:title>Qué incluye el examen precompra de un caballo y qué pedir por escrito</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.hipicaaldia.com/noticias/20261210-que-hacer-si-tu-caballo-se-lesiona-en-un-concurso-o-en-el-centro-hipico</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Hípica al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T17:12:40+01:00</news:publication_date>
+      <news:title>Qué hacer si tu caballo se lesiona en un concurso o en el centro hípico</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.hipicaaldia.com/noticias/20261209-julien-epaillard-y-donatello-d-auge-ganan-la-prueba-de-155-m-que-abre-el-chi-de</loc>
     <news:news>
       <news:publication>
