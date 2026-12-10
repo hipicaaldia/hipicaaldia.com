@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.hipicaaldia.com/noticias/20261210-martin-fuchs-y-fortjump-du-beaumenil-ganan-el-trofeo-de-ginebra-de-160-m-en-un</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Hípica al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T23:26:37+01:00</news:publication_date>
+      <news:title>Martin Fuchs y Fortjump du Beaumenil ganan el Trofeo de Ginebra, de 1,60 m, en un doblete suizo con Edouard Schmitz</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.hipicaaldia.com/noticias/20261210-marian-villaverde-de-empezar-a-montar-a-los-45-anos-a-buscar-el-gran-premio-de</loc>
     <news:news>
       <news:publication>
