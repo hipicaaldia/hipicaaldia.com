@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.hipicaaldia.com/noticias/20261210-marian-villaverde-de-empezar-a-montar-a-los-45-anos-a-buscar-el-gran-premio-de</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Hípica al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T12:33:58+01:00</news:publication_date>
+      <news:title>Marian Villaverde, de empezar a montar a los 45 años a buscar el Gran Premio de doma desde Argentina</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.hipicaaldia.com/noticias/20261209-julien-epaillard-y-donatello-d-auge-ganan-la-prueba-de-155-m-que-abre-el-chi-de</loc>
     <news:news>
       <news:publication>
