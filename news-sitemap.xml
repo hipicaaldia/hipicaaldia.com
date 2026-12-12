@@ -45,15 +45,4 @@
       <news:title>Qué hacer si tu caballo se lesiona en un concurso o en el centro hípico</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.hipicaaldia.com/noticias/20261209-julien-epaillard-y-donatello-d-auge-ganan-la-prueba-de-155-m-que-abre-el-chi-de</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Hípica al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T21:36:03+01:00</news:publication_date>
-      <news:title>Julien Epaillard y Donatello d&amp;#39;Auge ganan la prueba de 1,55 m que abre el CHI de Ginebra, clasificatoria para el Gran Premio Rolex</news:title>
-    </news:news>
-  </url>
 </urlset>
