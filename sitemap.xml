@@ -283,6 +283,18 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://www.hipicaaldia.com/noticias/20261212-scott-brash-y-hello-folie-ganan-la-final-rolex-ijrc-top-10-de-ginebra-de-160-m-y</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.hipicaaldia.com/noticias/20261212-steve-guerdat-y-lancelotta-ganan-la-coupe-de-geneve-de-160-m-en-el-dia-del</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://www.hipicaaldia.com/noticias/20261210-martin-fuchs-y-fortjump-du-beaumenil-ganan-el-trofeo-de-ginebra-de-160-m-en-un</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
@@ -451,19 +463,13 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.hipicaaldia.com/noticias/20261121-de-freitas-barcha-gana-con-imperio-egipcio-el-super-grand-prix-de-165-m-de</loc>
-    <lastmod>2026-11-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.hipicaaldia.com/noticias/20261121-francois-xavier-boudant-gana-con-fee-de-riverland-la-145-m-del-csi4-de-rouen</loc>
-    <lastmod>2026-11-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://www.hipicaaldia.com/noticias/20261121-bibici-cuelga-la-silla-gregory-cottard-retira-a-su-yegua-y-la-deja-en-casa-para</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.hipicaaldia.com/noticias/20261121-de-freitas-barcha-gana-con-imperio-egipcio-el-super-grand-prix-de-165-m-de</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -476,6 +482,12 @@
   </url>
   <url>
     <loc>https://www.hipicaaldia.com/noticias/20261121-epaillard-para-el-crono-en-3579-s-y-gana-el-3-brasseurs-prize-de-equi-seine</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.hipicaaldia.com/noticias/20261121-francois-xavier-boudant-gana-con-fee-de-riverland-la-145-m-del-csi4-de-rouen</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
