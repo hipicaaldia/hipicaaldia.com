@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.hipicaaldia.com/noticias/20261213-christian-kukuk-y-viki-van-gogh-ganan-el-gran-premio-csi5-de-thermal-de-160-m</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Hípica al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T13:37:00+01:00</news:publication_date>
+      <news:title>Christian Kukuk y Viki Van Gogh ganan el Gran Premio CSI5* de Thermal, de 1,60 m, por una décima sobre Mark Bluman</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.hipicaaldia.com/noticias/20261213-anquetin-y-perle-fine-van-t-gillekenshof-ganan-la-final-gold-3-de-145-m-del</loc>
     <news:news>
       <news:publication>
