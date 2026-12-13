@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.hipicaaldia.com/noticias/20261213-nayel-nassar-y-esi-ali-ganan-el-gran-premio-rolex-de-ginebra-de-160-m-su-primer</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Hípica al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T21:35:30+01:00</news:publication_date>
+      <news:title>Nayel Nassar y Esi Ali ganan el Gran Premio Rolex de Ginebra, de 1,60 m, su primer Major del Rolex Grand Slam</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.hipicaaldia.com/noticias/20261213-christian-kukuk-y-viki-van-gogh-ganan-el-gran-premio-csi5-de-thermal-de-160-m</loc>
     <news:news>
       <news:publication>
@@ -21,6 +32,17 @@
       </news:publication>
       <news:publication_date>2026-12-13T03:23:41+01:00</news:publication_date>
       <news:title>Anquetin y Perle-Fine van&amp;#39;t Gillekenshof ganan la Final Gold 3 de 1,45 m del Autumn MET</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.hipicaaldia.com/noticias/20261213-boyd-exell-gana-la-etapa-de-ginebra-de-la-copa-del-mundo-de-enganches-su</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Hípica al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T21:35:30+01:00</news:publication_date>
+      <news:title>Boyd Exell gana la etapa de Ginebra de la Copa del Mundo de enganches, su victoria número 15 en el CHI</news:title>
     </news:news>
   </url>
   <url>
