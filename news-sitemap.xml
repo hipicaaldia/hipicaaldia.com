@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.hipicaaldia.com/noticias/20261215-londres-frankfurt-y-ocala-llenan-la-semana-del-14-al-20-de-diciembre</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Hípica al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T03:30:17+01:00</news:publication_date>
+      <news:title>Londres, Frankfurt y Ocala llenan la semana del 14 al 20 de diciembre</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.hipicaaldia.com/noticias/20261215-el-frac-de-la-doma-de-ropa-de-montar-a-uniforme-de-gala</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Hípica al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T03:30:18+01:00</news:publication_date>
+      <news:title>El frac de la doma: de ropa de montar a uniforme de gala</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.hipicaaldia.com/noticias/20261213-nayel-nassar-y-esi-ali-ganan-el-gran-premio-rolex-de-ginebra-de-160-m-su-primer</loc>
     <news:news>
       <news:publication>
@@ -24,17 +46,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://www.hipicaaldia.com/noticias/20261213-anquetin-y-perle-fine-van-t-gillekenshof-ganan-la-final-gold-3-de-145-m-del</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Hípica al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T03:23:41+01:00</news:publication_date>
-      <news:title>Anquetin y Perle-Fine van&amp;#39;t Gillekenshof ganan la Final Gold 3 de 1,45 m del Autumn MET</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://www.hipicaaldia.com/noticias/20261213-boyd-exell-gana-la-etapa-de-ginebra-de-la-copa-del-mundo-de-enganches-su</loc>
     <news:news>
       <news:publication>
@@ -43,28 +54,6 @@
       </news:publication>
       <news:publication_date>2026-12-13T21:35:30+01:00</news:publication_date>
       <news:title>Boyd Exell gana la etapa de Ginebra de la Copa del Mundo de enganches, su victoria número 15 en el CHI</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.hipicaaldia.com/noticias/20261212-scott-brash-y-hello-folie-ganan-la-final-rolex-ijrc-top-10-de-ginebra-de-160-m-y</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Hípica al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T21:36:28+01:00</news:publication_date>
-      <news:title>Scott Brash y Hello Folie ganan la final Rolex IJRC Top 10 de Ginebra, de 1,60 m, y el británico iguala las tres victorias de Steve Guerdat</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.hipicaaldia.com/noticias/20261212-steve-guerdat-y-lancelotta-ganan-la-coupe-de-geneve-de-160-m-en-el-dia-del</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Hípica al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T21:36:27+01:00</news:publication_date>
-      <news:title>Steve Guerdat y Lancelotta ganan la Coupe de Genève, de 1,60 m, en el día del homenaje al campeón del mundo</news:title>
     </news:news>
   </url>
 </urlset>
