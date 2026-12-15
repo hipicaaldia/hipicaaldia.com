@@ -283,6 +283,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://www.hipicaaldia.com/noticias/20261215-el-coi-no-confirma-el-salto-la-doma-y-el-completo-para-los-juegos-de-brisbane</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://www.hipicaaldia.com/noticias/20261215-londres-frankfurt-y-ocala-llenan-la-semana-del-14-al-20-de-diciembre</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
@@ -457,12 +463,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.hipicaaldia.com/noticias/20261123-la-rolex-ijrc-top-10-final-cumple-25-ediciones-y-vuelve-a-reunir-en-ginebra-a-la</loc>
-    <lastmod>2026-11-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://www.hipicaaldia.com/noticias/20261123-chi-geneva-cumple-100-anos-palexpo-recibe-el-9-de-diciembre-la-major-de-salto</loc>
     <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
@@ -470,6 +470,12 @@
   </url>
   <url>
     <loc>https://www.hipicaaldia.com/noticias/20261123-istanbul-warriors-conquistan-la-gcl-super-cup-final-de-verona-y-se-llevan-25</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.hipicaaldia.com/noticias/20261123-la-rolex-ijrc-top-10-final-cumple-25-ediciones-y-vuelve-a-reunir-en-ginebra-a-la</loc>
     <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
