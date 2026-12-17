@@ -45,26 +45,4 @@
       <news:title>El COI no confirma el salto, la doma y el completo para los Juegos de Brisbane 2032 y los deja pendientes de una nueva evaluación</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.hipicaaldia.com/noticias/20261215-londres-frankfurt-y-ocala-llenan-la-semana-del-14-al-20-de-diciembre</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Hípica al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T03:30:17+01:00</news:publication_date>
-      <news:title>Londres, Frankfurt y Ocala llenan la semana del 14 al 20 de diciembre</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.hipicaaldia.com/noticias/20261215-el-frac-de-la-doma-de-ropa-de-montar-a-uniforme-de-gala</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Hípica al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T03:30:18+01:00</news:publication_date>
-      <news:title>El frac de la doma: de ropa de montar a uniforme de gala</news:title>
-    </news:news>
-  </url>
 </urlset>
