@@ -13,6 +13,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://www.hipicaaldia.com/noticias/20261217-charlotte-dujardin-y-brave-heart-ganan-el-gran-premio-de-doma-de-londres-con-su</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Hípica al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T21:38:52+01:00</news:publication_date>
+      <news:title>Charlotte Dujardin y Brave Heart ganan el Gran Premio de doma de Londres con su mejor nota, un 76 %</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.hipicaaldia.com/noticias/20261217-isabell-werth-se-borra-de-frankfurt-tras-la-operacion-de-urgencia-de-viva-gold</loc>
     <news:news>
       <news:publication>
@@ -32,17 +43,6 @@
       </news:publication>
       <news:publication_date>2026-12-16T03:24:06+01:00</news:publication_date>
       <news:title>Armando Trapote llevará tres caballos al CSI5*-W de Londres, con Gallardo y Jiménez Cobo en doma</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.hipicaaldia.com/noticias/20261215-el-coi-no-confirma-el-salto-la-doma-y-el-completo-para-los-juegos-de-brisbane</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Hípica al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T21:34:58+01:00</news:publication_date>
-      <news:title>El COI no confirma el salto, la doma y el completo para los Juegos de Brisbane 2032 y los deja pendientes de una nueva evaluación</news:title>
     </news:news>
   </url>
 </urlset>
