@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.hipicaaldia.com/noticias/20261218-david-simpson-y-cindy-r-ganan-la-puissance-de-londres-con-el-unico-nulo-sobre-el</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Hípica al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T13:35:17+01:00</news:publication_date>
+      <news:title>David Simpson y Cindy R ganan la Puissance de Londres con el único nulo sobre el muro de 2,13 m</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.hipicaaldia.com/noticias/20261217-londres-abre-la-liga-europea-con-17-paises-y-tres-whitaker-en-pista</loc>
     <news:news>
       <news:publication>
