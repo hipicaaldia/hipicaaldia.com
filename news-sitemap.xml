@@ -34,15 +34,4 @@
       <news:title>Isabell Werth se borra de Frankfurt tras la operación de urgencia de Viva Gold</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.hipicaaldia.com/noticias/20261216-armando-trapote-llevara-tres-caballos-al-csi5-w-de-londres-con-gallardo-y</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Hípica al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T03:24:06+01:00</news:publication_date>
-      <news:title>Armando Trapote llevará tres caballos al CSI5*-W de Londres, con Gallardo y Jiménez Cobo en doma</news:title>
-    </news:news>
-  </url>
 </urlset>
