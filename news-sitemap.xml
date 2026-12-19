@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.hipicaaldia.com/noticias/20261219-el-jeque-hamdan-gana-con-bullio-quasillo-el-mundial-de-raid-de-butheeb-y-los</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Hípica al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T21:35:23+01:00</news:publication_date>
+      <news:title>El jeque Hamdan gana con Bullio Quasillo el Mundial de raid de Butheeb y los Emiratos copan el podio y el oro por equipos</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.hipicaaldia.com/noticias/20261218-david-simpson-y-cindy-r-ganan-la-puissance-de-londres-con-el-unico-nulo-sobre-el</loc>
     <news:news>
       <news:publication>
