@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.hipicaaldia.com/noticias/20261221-harrie-smolders-gana-el-gran-premio-csi5-de-londres-con-estrello-eh-z-de-nueve</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Hípica al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T21:36:16+01:00</news:publication_date>
+      <news:title>Harrie Smolders gana el Gran Premio CSI5* de Londres con Estrello EH Z, de nueve años, en su debut a 1,60 m</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.hipicaaldia.com/noticias/20261221-la-semana-del-salto-mechelen-y-tres-csi-mas-entre-el-lunes-y-el-domingo</loc>
     <news:news>
       <news:publication>
@@ -35,6 +46,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://www.hipicaaldia.com/noticias/20261221-koos-de-ronde-gana-por-14-centesimas-a-boyd-exell-la-etapa-de-londres-de-la-copa</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Hípica al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T21:36:16+01:00</news:publication_date>
+      <news:title>Koos de Ronde gana por 14 centésimas a Boyd Exell la etapa de Londres de la Copa del Mundo de enganches</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.hipicaaldia.com/noticias/20261220-robert-whitaker-gana-con-vermento-el-gran-premio-de-la-copa-del-mundo-de-londres</loc>
     <news:news>
       <news:publication>
@@ -54,17 +76,6 @@
       </news:publication>
       <news:publication_date>2026-12-20T13:35:41+01:00</news:publication_date>
       <news:title>Sandra Sysojeva y Maxima Bella ganan por sorpresa la Kür CDI5* del Top 12 de Frankfurt con su mejor nota, un 83,45 %</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.hipicaaldia.com/noticias/20261219-el-jeque-hamdan-gana-con-bullio-quasillo-el-mundial-de-raid-de-butheeb-y-los</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Hípica al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T21:35:23+01:00</news:publication_date>
-      <news:title>El jeque Hamdan gana con Bullio Quasillo el Mundial de raid de Butheeb y los Emiratos copan el podio y el oro por equipos</news:title>
     </news:news>
   </url>
 </urlset>
