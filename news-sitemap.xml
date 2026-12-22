@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.hipicaaldia.com/noticias/20261222-milton-y-john-whitaker-el-tordo-que-rompio-la-barrera-del-millon-de-libras</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Hípica al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T03:35:04+01:00</news:publication_date>
+      <news:title>Milton y John Whitaker, el tordo que rompió la barrera del millón de libras</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.hipicaaldia.com/noticias/20261221-harrie-smolders-gana-el-gran-premio-csi5-de-londres-con-estrello-eh-z-de-nueve</loc>
     <news:news>
       <news:publication>
