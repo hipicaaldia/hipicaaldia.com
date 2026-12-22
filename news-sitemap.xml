@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.hipicaaldia.com/noticias/20261222-muere-a-los-92-anos-paul-weier-cuatro-veces-olimpico-con-suiza-y-autor-del</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Hípica al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T21:45:28+01:00</news:publication_date>
+      <news:title>Muere a los 92 años Paul Weier, cuatro veces olímpico con Suiza y autor del primer manual de comisarios de la FEI</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.hipicaaldia.com/noticias/20261222-milton-y-john-whitaker-el-tordo-que-rompio-la-barrera-del-millon-de-libras</loc>
     <news:news>
       <news:publication>
@@ -65,28 +76,6 @@
       </news:publication>
       <news:publication_date>2026-12-21T21:36:16+01:00</news:publication_date>
       <news:title>Koos de Ronde gana por 14 centésimas a Boyd Exell la etapa de Londres de la Copa del Mundo de enganches</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.hipicaaldia.com/noticias/20261220-robert-whitaker-gana-con-vermento-el-gran-premio-de-la-copa-del-mundo-de-londres</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Hípica al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T21:32:38+01:00</news:publication_date>
-      <news:title>Robert Whitaker gana con Vermento el Gran Premio de la Copa del Mundo de Londres y encabeza el primer podio cien por cien británico de la prueba</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.hipicaaldia.com/noticias/20261220-sandra-sysojeva-y-maxima-bella-ganan-por-sorpresa-la-kur-cdi5-del-top-12-de</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Hípica al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T13:35:41+01:00</news:publication_date>
-      <news:title>Sandra Sysojeva y Maxima Bella ganan por sorpresa la Kür CDI5* del Top 12 de Frankfurt con su mejor nota, un 83,45 %</news:title>
     </news:news>
   </url>
 </urlset>
