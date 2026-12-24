@@ -12,37 +12,4 @@
       <news:title>Muere a los 92 años Paul Weier, cuatro veces olímpico con Suiza y autor del primer manual de comisarios de la FEI</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.hipicaaldia.com/noticias/20261222-milton-y-john-whitaker-el-tordo-que-rompio-la-barrera-del-millon-de-libras</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Hípica al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T03:35:04+01:00</news:publication_date>
-      <news:title>Milton y John Whitaker, el tordo que rompió la barrera del millón de libras</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.hipicaaldia.com/noticias/20261221-harrie-smolders-gana-el-gran-premio-csi5-de-londres-con-estrello-eh-z-de-nueve</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Hípica al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T21:36:16+01:00</news:publication_date>
-      <news:title>Harrie Smolders gana el Gran Premio CSI5* de Londres con Estrello EH Z, de nueve años, en su debut a 1,60 m</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.hipicaaldia.com/noticias/20261221-koos-de-ronde-gana-por-14-centesimas-a-boyd-exell-la-etapa-de-londres-de-la-copa</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Hípica al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T21:36:16+01:00</news:publication_date>
-      <news:title>Koos de Ronde gana por 14 centésimas a Boyd Exell la etapa de Londres de la Copa del Mundo de enganches</news:title>
-    </news:news>
-  </url>
 </urlset>
