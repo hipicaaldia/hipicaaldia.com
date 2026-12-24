@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.hipicaaldia.com/noticias/20261224-muere-a-los-79-anos-johan-heins-el-primer-neerlandes-campeon-de-europa-de-salto</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Hípica al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T21:35:59+01:00</news:publication_date>
+      <news:title>Muere a los 79 años Johan Heins, el primer neerlandés campeón de Europa de salto y seleccionador en el oro olímpico de Dubbeldam</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.hipicaaldia.com/noticias/20261222-muere-a-los-92-anos-paul-weier-cuatro-veces-olimpico-con-suiza-y-autor-del</loc>
     <news:news>
       <news:publication>
