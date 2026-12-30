@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.hipicaaldia.com/noticias/20261230-axel-vandoorne-gana-el-gran-premio-de-mechelen-en-un-pleno-belga</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Hípica al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T10:59:53+01:00</news:publication_date>
+      <news:title>Axel Vandoorne gana el Gran Premio de Mechelen en un pleno belga</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.hipicaaldia.com/noticias/20261229-fuchs-supera-a-guerdat-en-el-150-m-del-csi5-de-mechelen</loc>
     <news:news>
       <news:publication>
