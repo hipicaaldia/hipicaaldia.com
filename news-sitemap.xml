@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.hipicaaldia.com/noticias/20261231-las-normas-fei-de-2027-entran-en-vigor-este-viernes-la-doma-pierde-la-nota-de</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Hípica al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T21:37:06+01:00</news:publication_date>
+      <news:title>Las normas FEI de 2027 entran en vigor este viernes: la doma pierde la nota de conjunto y sube a nueve años la edad mínima en el Gran Premio de CDI5*</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.hipicaaldia.com/noticias/20261231-dries-degrieck-repite-victoria-en-la-copa-del-mundo-de-enganches-de-mechelen-y</loc>
     <news:news>
       <news:publication>
