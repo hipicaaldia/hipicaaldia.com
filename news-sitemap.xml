@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.hipicaaldia.com/noticias/20261231-dries-degrieck-repite-victoria-en-la-copa-del-mundo-de-enganches-de-mechelen-y</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Hípica al Día</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T13:34:26+01:00</news:publication_date>
+      <news:title>Dries Degrieck repite victoria en la Copa del Mundo de enganches de Mechelen y deja segundo a Boyd Exell</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.hipicaaldia.com/noticias/20261230-steve-guerdat-gana-con-albfuhren-s-iashin-sitte-la-copa-del-mundo-de-160-m-de</loc>
     <news:news>
       <news:publication>
@@ -21,28 +32,6 @@
       </news:publication>
       <news:publication_date>2026-12-30T10:59:53+01:00</news:publication_date>
       <news:title>Axel Vandoorne gana el Gran Premio de Mechelen en un pleno belga</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.hipicaaldia.com/noticias/20261229-fuchs-supera-a-guerdat-en-el-150-m-del-csi5-de-mechelen</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Hípica al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T08:42:14+01:00</news:publication_date>
-      <news:title>Fuchs supera a Guerdat en el 1,50 m del CSI5* de Mechelen</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.hipicaaldia.com/noticias/20261229-laudrup-dufour-y-mount-st-john-freestyle-ganan-tambien-el-estilo-libre-de-la</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Hípica al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T13:35:47+01:00</news:publication_date>
-      <news:title>Laudrup-Dufour y Mount St John Freestyle ganan también el estilo libre de la Copa del Mundo de Mechelen, con un 90,245%</news:title>
     </news:news>
   </url>
 </urlset>
