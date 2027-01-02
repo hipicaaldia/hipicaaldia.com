@@ -23,26 +23,4 @@
       <news:title>Dries Degrieck repite victoria en la Copa del Mundo de enganches de Mechelen y deja segundo a Boyd Exell</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.hipicaaldia.com/noticias/20261230-steve-guerdat-gana-con-albfuhren-s-iashin-sitte-la-copa-del-mundo-de-160-m-de</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Hípica al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T21:34:47+01:00</news:publication_date>
-      <news:title>Steve Guerdat gana con Albführen&amp;#39;s Iashin Sitte la Copa del Mundo de 1,60 m de Mechelen, la última de 2026</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.hipicaaldia.com/noticias/20261230-axel-vandoorne-gana-el-gran-premio-de-mechelen-en-un-pleno-belga</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Hípica al Día</news:name>
-        <news:language>es</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T10:59:53+01:00</news:publication_date>
-      <news:title>Axel Vandoorne gana el Gran Premio de Mechelen en un pleno belga</news:title>
-    </news:news>
-  </url>
 </urlset>
